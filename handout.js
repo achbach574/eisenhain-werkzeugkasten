@@ -1,5 +1,5 @@
-import OBR from "./vendor/obr-sdk.js?v=9";
-import { showOverlay, hideOverlay } from "./show.js?v=9";
+import OBR from "./vendor/obr-sdk.js?v=10";
+import { showOverlay, hideOverlay } from "./show.js?v=10";
 
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);

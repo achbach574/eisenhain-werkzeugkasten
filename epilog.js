@@ -1,6 +1,6 @@
 // Epilog: Die volle Gym-Karte liegt bereit und ersetzt im richtigen Moment die leere.
-import OBR from "./vendor/obr-sdk.js?v=9";
-import { showOverlay } from "./show.js?v=9";
+import OBR from "./vendor/obr-sdk.js?v=10";
+import { showOverlay } from "./show.js?v=10";
 
 const isFull = (i) => /voll/i.test(i.name || "");
 

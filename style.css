@@ -131,3 +131,9 @@ code { background: #120d0a; border: 1px solid var(--line); border-radius: 4px; p
 .skript .var { display: inline-block; font-family: "Segoe UI", system-ui, sans-serif; font-size: .78em; font-weight: 700; color: #ffd98a; background: #4a3516; border-radius: 6px; padding: 0 5px; margin-right: 3px; }
 .skript .note { color: var(--muted); font-style: italic; }
 .skript ul, .skript ol { margin: 0 0 7px; padding-left: 20px; }
+
+/* Skript: Moment für den Kartenwechsel */
+.skript .blk.karte { background: #33200f; border: 1px solid #a0612a; border-left: 5px solid #ff9a3c; padding: 6px 10px; }
+.skript .blk.karte .ktitle { font-weight: 800; color: #ffd2a3; }
+.skript .blk.karte .kico { display: inline-block; width: 1.3em; color: #ff9a3c; }
+.skript .blk.karte .kwhen { color: #d9b48f; font-size: .86em; margin-left: 1.3em; }

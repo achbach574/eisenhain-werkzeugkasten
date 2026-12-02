@@ -1,7 +1,7 @@
 // Spielstand: Was die Helden bisher geschafft haben, und was daraus folgt.
-import OBR from "./vendor/obr-sdk.js?v=9";
-import { ID } from "./core.js?v=9";
-import { STACKS } from "./data.js?v=9";
+import OBR from "./vendor/obr-sdk.js?v=10";
+import { ID } from "./core.js?v=10";
+import { STACKS } from "./data.js?v=10";
 
 export const SPIEL_KEY = `${ID}/spielstand`;
 
@@ -47,8 +47,8 @@ export function folgen(s) {
   const lost = Object.entries(s.stapel).filter(([, v]) => v === "verloren").map(([k]) => STACKS[k].name);
   const out = [];
   out.push(`<b>Countdown im Finale startet bei ${countdownStart(s)}</b> (${s.halle ? "Halle befreit: 8" : "durchgerannt: 6"}${s.stuerze ? `, ${Math.min(2, s.stuerze)} Sturz/Stürze` : ""}).`);
-  if (n === 5) out.push("<b>5 Stapel gerettet:</b> Das Gym bekommt alles zurück. Szene 12 wird schwer, aber herrlich.");
-  else if (n >= 3) out.push(`<b>${n} Stapel gerettet:</b> Im Epilog stehen ein paar rosa Hanteln im Gym, die keiner benutzen will.`);
+  if (n >= 4) out.push("<b>Alle 4 Stapel gerettet:</b> Das Gym bekommt alles zurück. Szene 12 wird schwer, aber herrlich.");
+  else if (n >= 2) out.push(`<b>${n} Stapel gerettet:</b> Im Epilog stehen ein paar rosa Hanteln im Gym, die keiner benutzen will.`);
   else out.push(`<b>Nur ${n} Stapel gerettet:</b> Im Finale kommt ein vierter Schritt dazu. Die eingebauten Scheiben müssen aus dem Wiederholer gerissen werden.`);
   if (lost.length) out.push(`Eingeschmolzen: ${lost.join(", ")}.`);
   if (s.rita === "umgedreht") out.push("<b>Rita ist umgedreht:</b> Sie bringt in Szene 12 das vierte Rad und bleibt im Epilog als Trainerin.");
@@ -65,9 +65,10 @@ export function flags(s, takt) {
   if (s.rita === "umgedreht") f.add("rita");
   if (s.rita === "geflohen") f.add("geflohen");
   if (s.hammer >= 3) f.add("hammer");
-  if (n === 5) f.add("alle");
-  if (n >= 3 && n <= 4) f.add("einige");
-  if (n <= 2) f.add("wenige");
+  // Hildes Stapel wird in Szene 8 immer zerquetscht, es bleiben 4 zu retten.
+  if (n >= 4) f.add("alle");
+  if (n >= 2 && n <= 3) f.add("einige");
+  if (n <= 1) f.add("wenige");
   for (const [k, v] of Object.entries(s.stapel)) {
     if (v === "gerettet") { f.add(k); f.add(STACKS[k].short.toLowerCase()); }
     if (v === "verloren") f.add(`${k}-verloren`);

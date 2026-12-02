@@ -1,6 +1,6 @@
-import OBR from "./vendor/obr-sdk.js?v=9";
-import { ID, CATALOG, readState, stageFor, hearts, maxFor, MAX_KEY } from "./core.js?v=9";
-import { getSettings, addWound, healWound, setVariant, escapeHtml, mutateWounds } from "./actions.js?v=9";
+import OBR from "./vendor/obr-sdk.js?v=10";
+import { ID, CATALOG, readState, stageFor, hearts, maxFor, MAX_KEY } from "./core.js?v=10";
+import { getSettings, addWound, healWound, setVariant, escapeHtml, mutateWounds } from "./actions.js?v=10";
 
 const tokenId = new URLSearchParams(location.search).get("id");
 const $ = (id) => document.getElementById(id);

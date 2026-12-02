@@ -1,12 +1,12 @@
-import OBR from "./vendor/obr-sdk.js?v=9";
-import { GOBLINS, GOBLIN_KEY, STACKS, stackKeyOf, goblinFor } from "./data.js?v=9";
-import { CATALOG } from "./core.js?v=9";
-import { addWound, escapeHtml } from "./actions.js?v=9";
-import { showOverlay } from "./show.js?v=9";
-import { moveBelt, returnStacks } from "./belt.js?v=9";
-import { getSpiel } from "./state.js?v=9";
-import { nameOfToken } from "./shake.js?v=9";
-import { playStamp } from "./sound.js?v=9";
+import OBR from "./vendor/obr-sdk.js?v=10";
+import { GOBLINS, GOBLIN_KEY, STACKS, stackKeyOf, goblinFor } from "./data.js?v=10";
+import { CATALOG } from "./core.js?v=10";
+import { addWound, escapeHtml } from "./actions.js?v=10";
+import { showOverlay } from "./show.js?v=10";
+import { moveBelt, returnStacks } from "./belt.js?v=10";
+import { getSpiel } from "./state.js?v=10";
+import { nameOfToken } from "./shake.js?v=10";
+import { playStamp } from "./sound.js?v=10";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const $ = (id) => document.getElementById(id);
