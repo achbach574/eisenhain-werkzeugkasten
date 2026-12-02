@@ -137,3 +137,9 @@ code { background: #120d0a; border: 1px solid var(--line); border-radius: 4px; p
 .skript .blk.karte .ktitle { font-weight: 800; color: #ffd2a3; }
 .skript .blk.karte .kico { display: inline-block; width: 1.3em; color: #ff9a3c; }
 .skript .blk.karte .kwhen { color: #d9b48f; font-size: .86em; margin-left: 1.3em; }
+
+/* Skript: Wege und Teile im Epilog deutlich trennen */
+.skript .blk.weg { border: 2px solid #ff9a3c; box-shadow: 0 0 0 3px rgba(255,154,60,.15); margin-top: 16px; }
+.skript .blk.weg > .tag { font-size: 13px; color: #ffb36b; }
+.skript .blk.teil { margin-top: 16px; border-width: 2px; }
+.skript .blk.teil > .tag { font-size: 13px; }

@@ -1,6 +1,6 @@
-import OBR from "./vendor/obr-sdk.js?v=10";
-import { OV_MODAL } from "./show.js?v=10";
-import { SHAKES } from "./data.js?v=10";
+import OBR from "./vendor/obr-sdk.js?v=12";
+import { OV_MODAL } from "./show.js?v=12";
+import { SHAKES } from "./data.js?v=12";
 
 const stage = document.getElementById("stage");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

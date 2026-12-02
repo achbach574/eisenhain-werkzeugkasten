@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Eisenhain-Werkzeugkasten</title>
-  <link rel="stylesheet" href="./style.css?v=10">
+  <link rel="stylesheet" href="./style.css?v=12">
 </head>
 <body>
   <div class="tabs">
@@ -145,6 +145,13 @@
     </div>
     <h2>Ausgabe</h2>
     <pre id="out" class="out"></pre>
+    <h2>Bilder sichern</h2>
+    <div class="muted">Holt die Originalbilder aller Tokens und Karten dieser Szene auf deinen Rechner. Dateiname = Token-Name.</div>
+    <div class="row" style="margin-top:6px">
+      <button id="imgAll" class="ok" style="flex:1">Alle Bilder herunterladen</button>
+      <button id="imgList" style="flex:1">Nur Liste zeigen</button>
+    </div>
+    <div id="imgOut" class="rules" style="margin-top:6px"></div>
   </section>
 
   <section id="secW">
@@ -174,6 +181,6 @@
 
   </section>
 
-  <script type="module" src="./panel.js?v=10"></script>
+  <script type="module" src="./panel.js?v=12"></script>
 </body>
 </html>

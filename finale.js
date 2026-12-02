@@ -1,7 +1,7 @@
 // Finale: Countdown-Scheibe und Herzpunkte.
-import OBR, { buildImage } from "./vendor/obr-sdk.js?v=10";
-import { ID } from "./core.js?v=10";
-import { findMap } from "./layout.js?v=10";
+import OBR, { buildImage } from "./vendor/obr-sdk.js?v=12";
+import { ID } from "./core.js?v=12";
+import { findMap } from "./layout.js?v=12";
 
 export const CD_KEY = `${ID}/countdown`;
 export const HERZ_KEY = `${ID}/herzpunkte`;

@@ -239,7 +239,7 @@
 {
 "tag": "MECHANIK: Die Wippbrücke",
 "kind": "mechanik",
-"html": "<p>Leg auf Owlbear eine Linie aus sieben Feldern an: drei Felder linke Hälfte, die Mittelstange, drei Felder rechte Hälfte. Links und rechts davon liegen die festen Felsplattformen.</p>\n<table><thead><tr><th>•</th><th>Jeder Held zählt 2 Gewicht. Egal wie viele Arme, Ketten oder Schnauzer er trägt.</th></tr></thead><tbody><tr><td>•</td><td>Jede Hantelscheibe zählt 1 Gewicht.</td></tr><tr><td>•</td><td>Zähle, wie viel Gewicht auf der linken und wie viel auf der rechten Hälfte liegt. Wer auf einer Plattform steht, zählt nicht.</td></tr><tr><td>•</td><td>Unterschied 0 bis 2: Die Brücke wackelt, aber sie hält.</td></tr><tr><td>•</td><td>Unterschied 3 oder mehr: Die Brücke kippt. Alle Helden auf der Brücke machen eine Geschick-Probe. Wer scheitert, rutscht ab und hängt an der Kante.</td></tr><tr><td>•</td><td>Hantelscheiben können auf die rechte Hälfte geworfen werden (Probe: Stärke oder Geschick). Ein misslungener Wurf fällt in den Abgrund. Die Scheibe ist weg.</td></tr></tbody></table>"
+"html": "<p>Leg auf Owlbear eine Linie aus sieben Feldern an: drei Felder linke Hälfte, die Mittelstange, drei Felder rechte Hälfte. Links und rechts davon liegen die festen Felsplattformen.</p>\n<ul><li>Jeder Held zählt 2 Gewicht. Egal wie viele Arme, Ketten oder Schnauzer er trägt.</li><li>Jede Hantelscheibe zählt 1 Gewicht.</li><li>Zähle, wie viel Gewicht auf der linken und wie viel auf der rechten Hälfte liegt. Wer auf einer Plattform steht, zählt nicht.</li><li>Unterschied 0 bis 2: Die Brücke wackelt, aber sie hält.</li><li>Unterschied 3 oder mehr: Die Brücke kippt. Alle Helden auf der Brücke machen eine Geschick-Probe. Wer scheitert, rutscht ab und hängt an der Kante.</li><li>Hantelscheiben können auf die rechte Hälfte geworfen werden (Probe: Stärke oder Geschick). Ein misslungener Wurf fällt in den Abgrund. Die Scheibe ist weg.</li></ul>"
 },
 {
 "tag": "LÖSUNGSWEG FÜR DICH",
@@ -355,7 +355,7 @@
 {
 "tag": "DIE DREI WEGE ZUM SIEG",
 "kind": "die",
-"html": "<p>Die Wege lassen sich kombinieren. Die meisten Gruppen machen von allem etwas.</p>\n<p>1. Die Herzscheibe befreien</p>\n<p>Drei erfolgreiche Schritte stoppen den großen Wiederholer endgültig.</p>\n<ol><li>Die Maschine erklettern oder einen Weg zum Kern freilegen (Stärke, Geschick oder eine kreative Idee).</li><li>Die Ketten um die Herzscheibe lösen, zerreißen oder wegschießen.</li><li>Die Herzscheibe herausheben. Sie ist so schwer, dass ein Held allein es nicht schafft. Zwei Helden müssen gemeinsam heben, einer davon als Spotter. Genau das, was Karl nie gelernt hat.</li></ol>\n<p>Wurden in Szene 8 nur 0 bis 2 Stapel gerettet, kommt ein vierter Schritt dazu: Die eingebauten Hantelscheiben müssen aus dem Gerüst gerissen werden, sonst läuft die Maschine trotz fehlender Herzscheibe weiter.</p>\n<p>2. Karl besiegen</p>\n<p>Karl kann im Kampf zu Boden gebracht werden. Das stoppt aber nicht die Maschine. Ein besiegter Karl bleibt am Boden liegen und läuft im Liegen weiter mit den Beinen, bis die Herzscheibe befreit ist. Es ist traurig und ein bisschen lustig zugleich.</p>\n<p>3. Karl erreichen</p>"
+"html": "<p>Die Wege lassen sich kombinieren. Die meisten Gruppen machen von allem etwas.</p>\n<p>1. Die Herzscheibe befreien</p>\n<p>Drei erfolgreiche Schritte stoppen den großen Wiederholer endgültig.</p>\n<ol><li>Die Maschine erklettern oder einen Weg zum Kern freilegen (Stärke, Geschick oder eine kreative Idee).</li><li>Die Ketten um die Herzscheibe lösen, zerreißen oder wegschießen.</li><li>Die Herzscheibe herausheben. Sie ist so schwer, dass ein Held allein es nicht schafft. Zwei Helden müssen gemeinsam heben, einer davon als Spotter. Genau das, was Karl nie gelernt hat.</li></ol>\n<p>Wurden in Szene 8 nur 0 oder 1 Stapel gerettet, kommt ein vierter Schritt dazu: Die eingebauten Hantelscheiben müssen aus dem Gerüst gerissen werden, sonst läuft die Maschine trotz fehlender Herzscheibe weiter.</p>\n<p>2. Karl besiegen</p>\n<p>Karl kann im Kampf zu Boden gebracht werden. Das stoppt aber nicht die Maschine. Ein besiegter Karl bleibt am Boden liegen und läuft im Liegen weiter mit den Beinen, bis die Herzscheibe befreit ist. Es ist traurig und ein bisschen lustig zugleich.</p>\n<p>3. Karl erreichen</p>"
 },
 {
 "tag": "MUSIK",
@@ -456,7 +456,7 @@
 {
 "tag": null,
 "kind": "vorlesen",
-"html": "<p>Ihr hebt die Herzscheibe gemeinsam an. Sie ist schwer. Ehrlich schwer. Und trotzdem fühlt sie sich leichter an als alles, was ihr heute getragen habt.</p>\n<p>Die Wippbrücke.</p>\n<p>Die Brücke über dem Abgrund schwankt, als ihr sie betretet. Die Herzscheibe wiegt so viel wie zwei von euch.</p>\n<p><span class=\"var\">[Wenn die Gruppe in Szene 10 gut über die Brücke kam:]</span> Diesmal wisst ihr, was zu tun ist. Ihr verteilt euch, ohne ein Wort zu sagen, und die Brücke bleibt ruhig wie ein Tisch.</p>\n<p><span class=\"var\">[Wenn es in Szene 10 Stürze gab:]</span> Die Bretter knarren. Einer von euch schaut nach unten und bereut es sofort. Aber ihr kennt die Brücke jetzt. Schritt für Schritt balanciert ihr hinüber, und diesmal fällt niemand.</p>\n<p>Der Pausenraum.</p>\n<p>Die kleine Holztür steht offen. Die Uhr an der Wand, die vorhin stillstand, tickt wieder.</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Karl bleibt vor seinem Spind stehen. Er öffnet ihn, sieht lange hinein und legt das alte Stirnband zurück an seinen Platz. Dann schließt er die Tür. Sehr leise.</p>\n<p><span class=\"var\">[Wenn Karl nicht dabei ist:]</span> Auf der Bank liegt eine dünne Staubschicht. Mitten darin ist ein frischer Abdruck zu sehen. Jemand hat hier gesessen. Endlich.</p>\n<p>Die Gießerei.</p>\n<p>Die Öfen sind nur noch Glut. Neben dem stillen Hammer steht ein alter Lastkarren, gerade groß genug für die Gewichte. Er hat drei Räder.</p>\n<p><span class=\"var\">[Wenn Rita umgedreht ist:]</span> Von der Plattform klettert Rita Reps herunter. Unter dem Arm trägt sie ein viertes Rad. „Ich hab es abgeschraubt, damit niemand Gewichte zurückbringen kann“, sagt sie. „Jetzt ist es wohl andersrum.“ Sie schraubt es selbst an. Funke, Zange, Klopper und Pinky stellen sich hinter den Karren und schieben. Pinky hat Rosalinde in die Schürzentasche gesteckt.</p>\n<p><span class=\"var\">[Wenn Rita geflohen ist:]</span> Das vierte Rad liegt zerbrochen unter der Plattform. Ihr stemmt die Ecke des Karrens selbst hoch und tragt sie. Die Schurzgoblins sehen sich an, zucken mit den Schultern und schieben trotzdem mit. Klopper flüstert: „Das ist das schwerste Training, das ich je hatte.“ Er lächelt dabei.</p>\n<p>Die Halle der ewigen Wiederholung.</p>\n<p>Die Laufbänder stehen still. Die Rampe nach oben ist steil, und der volle Karren rollt immer wieder ein Stück zurück.</p>\n<p><span class=\"var\">[Wenn die Halle befreit wurde:]</span> Da stehen die Menschen, die ihr befreit habt. Der alte Gym-Veteran, die Bürgerin, der Zwerg, die junge Athletin und ein sehr verwirrter Goblin. Ohne ein Wort packen sie mit an. Sie schieben im eigenen Tempo. Bei der Hälfte der Rampe sagt der Veteran: „Pause.“ Alle bleiben stehen. Niemand hat Angst davor. Dann schieben sie weiter.</p>\n<p>Zum Shaker im Schacht.</p>"
+"html": "<p>Ihr hebt die Herzscheibe gemeinsam an. Sie ist schwer. Ehrlich schwer. Und trotzdem fühlt sie sich leichter an als alles, was ihr heute getragen habt.</p>\n<p>Die Wippbrücke.</p>\n<p>Die Brücke über dem Abgrund schwankt, als ihr sie betretet. Die Herzscheibe wiegt so viel wie zwei von euch.</p>\n<p><span class=\"var\">[Wenn die Gruppe in Szene 10 gut über die Brücke kam:]</span> Diesmal wisst ihr, was zu tun ist. Ihr verteilt euch, ohne ein Wort zu sagen, und die Brücke bleibt ruhig wie ein Tisch.</p>\n<p><span class=\"var\">[Wenn es in Szene 10 Stürze gab:]</span> Die Bretter knarren. Einer von euch schaut nach unten und bereut es sofort. Aber ihr kennt die Brücke jetzt. Schritt für Schritt balanciert ihr hinüber, und diesmal fällt niemand.</p>\n<p>Der Pausenraum.</p>\n<p>Die kleine Holztür steht offen. Die Uhr an der Wand, die vorhin stillstand, tickt wieder.</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Karl bleibt vor seinem Spind stehen. Er öffnet ihn, sieht lange hinein und legt das alte Stirnband zurück an seinen Platz. Dann schließt er die Tür. Sehr leise.</p>\n<p><span class=\"var\">[Wenn Karl nicht dabei ist:]</span> Auf der Bank liegt eine dünne Staubschicht. Mitten darin ist ein frischer Abdruck zu sehen. Jemand hat hier gesessen. Endlich.</p>\n<p>Die Gießerei.</p>\n<p>Die Öfen sind nur noch Glut. Neben dem stillen Hammer steht ein alter Lastkarren, gerade groß genug für die Gewichte. Er hat drei Räder.</p>\n<p><span class=\"var\">[Wenn Rita umgedreht ist:]</span> Von der Plattform klettert Rita Reps herunter. Unter dem Arm trägt sie ein viertes Rad. „Ich hab es abgeschraubt, damit niemand Gewichte zurückbringen kann“, sagt sie. „Jetzt ist es wohl andersrum.“ Sie schraubt es selbst an. Funke, Zange, Klopper und Pinky stellen sich hinter den Karren und schieben. Pinky hat Rosalinde in die Schürzentasche gesteckt.</p>\n<p><span class=\"var\">[Wenn Rita geflohen ist:]</span> Das vierte Rad liegt zerbrochen unter der Plattform. Ihr stemmt die Ecke des Karrens selbst hoch und tragt sie. Die Schurzgoblins sehen sich an, zucken mit den Schultern und schieben trotzdem mit. Klopper flüstert: „Das ist das schwerste Training, das ich je hatte.“ Er lächelt dabei.</p>\n<p>Die Halle der ewigen Wiederholung.</p>\n<p>Die Laufbänder stehen still. Die Rampe nach oben ist steil, und der volle Karren rollt immer wieder ein Stück zurück.</p>\n<p><span class=\"var\">[Wenn die Halle befreit wurde:]</span> Da stehen die Menschen, die ihr befreit habt. Der alte Gym-Veteran, die Bürgerin, der Zwerg, die junge Athletin und ein sehr verwirrter Goblin. Ohne ein Wort packen sie mit an. Sie schieben im eigenen Tempo. Bei der Hälfte der Rampe sagt der Veteran: „Pause.“ Alle bleiben stehen. Niemand hat Angst davor. Dann schieben sie weiter.</p>\n<p><span class=\"var\">[Wenn die Gruppe durchgerannt ist:]</span> Die Trainierenden stehen noch zwischen den Geräten, erschöpft und mit leerem Blick. Ihr ruft ihnen zu, und einer nach dem anderen hebt den Kopf. Sie helfen, aber langsam, als müssten sie sich erst daran erinnern, wie man etwas freiwillig tut. Oben angekommen, setzt sich die junge Athletin hin und weint vor Erleichterung.</p>\n<p>Zum Shaker im Schacht.</p>"
 },
 {
 "tag": "MUSIK",
@@ -476,27 +476,7 @@
 {
 "tag": null,
 "kind": "vorlesen",
-"html": "<p>Der alte Aufzug ächzt, als ihr die Herzscheibe hineinstellt. Für alles andere ist kein Platz. Doch oben an der Falltür wartet schon jemand: die Goblins aus dem Geräteraum. Sie bilden eine lange Kette und reichen die Hantelscheiben eine nach der anderen nach oben. „Das ist keine Arbeit“, ruft einer. „Das ist Mannschaftssport!“</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Am Ende bleibt eine einzelne Scheibe übrig. Einer von euch drückt sie Karl in die Hand und sagt: „Ich spotte dich.“ Karl sieht die Scheibe lange an. Seine Hände zittern. Dann trägt er zum ersten Mal seit zwölf Jahren wieder Eisen. Er lässt nicht los.</p>\n<p><span class=\"var\">[Nur bei Ende C: Pumpfurt rennt]</span></p>"
-},
-{
-"tag": "MUSIK",
-"kind": "musik",
-"html": "<div class=\"mtrack\"><span class=\"mico\">♫</span>Run!</div><div class=\"mwhen\">Nur bei Ende C.</div>"
-},
-{
-"tag": null,
-"kind": "vorlesen",
-"html": "<p>Schon im Geräteraum hört ihr es: das Trampeln. Tapp. Tapp. Tapp. Als ihr die Tür zur großen Halle aufstoßt, rennt dort ganz Pumpfurt im Kreis. Der Bäcker. Die alte Frau vom Brunnen. Der Mann, der sich mit der Taube streitet, rennt jetzt neben ihr her. Alle haben rote Augen, und alle laufen im Takt.</p>"
-},
-{
-"tag": "MUSIK",
-"kind": "musik",
-"html": "<div class=\"mtrack\"><span class=\"mico\">■</span>Musik aus</div><div class=\"mwhen\">Wenn die Gruppe stehen bleibt.</div>"
-},
-{
-"tag": null,
-"kind": "vorlesen",
-"html": "<p>Ihr bleibt stehen. Alle zusammen. Ihr sagt kein Wort. Und um euch herum wird es langsamer. Einer nach dem anderen stolpert, bleibt stehen und sieht sich verwirrt um. Mitten durch die stille Menge öffnet sich ein Weg zum Schrein.</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Karl tritt nach vorn, holt tief Luft und ruft: „Stopp!“ Ganz Pumpfurt bleibt auf einen Schlag stehen. Dann setzt sich der Bäcker auf den Boden und lacht. Diesmal lacht niemand über Karl.</p>"
+"html": "<p>Der alte Aufzug ächzt, als ihr die Herzscheibe hineinstellt. Für alles andere ist kein Platz. Einen Moment lang steht ihr ratlos vor dem Berg aus Hantelscheiben.</p>\n<p><span class=\"var\">[Wenn die Halle befreit wurde:]</span> Dann tritt der alte Gym-Veteran neben euch. Hinter ihm kommen die Bürgerin, der Zwerg, die junge Athletin und all die anderen, die ihr von den Laufbändern geholt habt. Ohne ein Wort stellen sie sich in den Schacht, einer über dem anderen, und bilden eine lange Kette bis hinauf zur Falltür. Scheibe für Scheibe wandert nach oben. Der Zwerg reicht jede Scheibe weiter, als wäre sie ein Fass Bier. Die junge Athletin zählt laut mit, aber nicht im Takt. Einfach so, wie es ihr gefällt.</p>\n<p>Ganz oben dreht sich der Veteran zu euch um. „Ihr habt uns hochgezogen. Jetzt ziehen wir mit.“</p>\n<p><span class=\"var\">[Wenn die Gruppe durchgerannt ist:]</span> Hinter euch hört ihr Schritte, langsam und unsicher. Es sind die Trainierenden aus der Halle, mit noch müden Augen. Sie sind euch den ganzen Weg gefolgt. Einer nach dem anderen stellt sich in den Schacht und bildet eine Kette nach oben. Sie sind langsam, und manchmal muss jemand kurz verschnaufen. Aber keiner lässt los.</p>\n<p>Die junge Athletin flüstert: „Ihr seid an uns vorbeigerannt. Wir nicht an euch.“</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Am Ende bleibt eine einzelne Scheibe übrig. Einer von euch drückt sie Karl in die Hand und sagt: „Ich spotte dich.“ Karl sieht die Scheibe lange an. Seine Hände zittern. Dann trägt er zum ersten Mal seit zwölf Jahren wieder Eisen. Er lässt nicht los.</p>\n<p><span class=\"var\">[Nur bei Ende C: Der Takt von oben]</span> Schon im Schacht hört ihr es. Über euch, durch Stein und Holz: Tapp. Tapp. Tapp. Tausende Füße im selben Takt. Die Menschen in der Kette erstarren. Die junge Athletin wird blass. „Das ist der Takt“, flüstert sie. „Den kenne ich.“ Für einen Moment zucken ihre Füße. Dann packt der Veteran ihre Hand, und sie hält still.</p>\n<p>Niemand sagt etwas. Aber ihr tragt schneller.</p>"
 }
 ]
 },
@@ -505,64 +485,129 @@
 "title": "Szene 13: Epilog am Schrein des ewigen Pumps",
 "blocks": [
 {
+"tag": "WERKZEUGKASTEN",
+"kind": "tool",
+"html": "<p>Vorher in der Epilog-Szene: Reiter „Finale“ → „Volle Karte bereitlegen“. Dann ist nur das leere Abend-Gym zu sehen.</p>"
+},
+{
+"tag": "SL: So ist die Szene aufgebaut",
+"kind": "sl",
+"html": "<p>Teil 1 und Teil 3 liest du immer. Dazwischen liest du genau einen der beiden Wege:</p>\n<ul><li>Weg A: Pumpfurt wartet. Wenn das Finale mit dem guten oder dem harten Ende ausgegangen ist.</li><li>Weg B: Pumpfurt rennt. Wenn der Countdown im Finale 0 erreicht hat (Ende C).</li></ul>"
+},
+{
 "tag": "MUSIK",
 "kind": "musik",
 "html": "<div class=\"mtrack\"><span class=\"mico\">■</span>Keine Musik</div><div class=\"mwhen\">Erst Stille, bis zum letzten Lift.</div>"
 },
 {
-"tag": "VORLESEN",
-"kind": "vorlesen",
-"html": "<p>Ihr steigt durch die Falltür in den Geräteraum. Es riecht nach Holz, Kreide und Abendluft. Das traurige Handtuch liegt noch an seinem Platz. Hinter euch drängen sich all die Menschen aus der Tiefe durch die enge Luke.</p>\n<p>Dann stoßt ihr die Tür zur großen Halle auf.</p>"
+"tag": "TEIL 1: Ankunft (immer)",
+"kind": "vorlesen teil",
+"html": "<p>Ihr steigt durch die Falltür in den Geräteraum. Es riecht nach Holz, Kreide und Abendluft. Hinter euch drängen sich all die Menschen aus der Tiefe durch die enge Luke. Doch an der Tür zur großen Halle bleiben sie stehen. Bert stellt seine zwei Stapel ab und wischt sich über die Stirn. „War nur kurz“, sagt er. Dann tritt er zur Seite. „Das da drin ist euer Moment.“</p>\n<p>Ihr stoßt die Tür zur großen Halle auf.</p>"
 },
 {
 "tag": "SZENENWECHSEL",
 "kind": "karte",
-"html": "<div class=\"ktitle\"><span class=\"kico\">▶</span>Jetzt Karte „Epilog“ aufziehen</div><div class=\"kwhen\">Genau mit dem Aufstoßen der Tür. Die volle Karte liegt unsichtbar bereit.</div>"
+"html": "<div class=\"ktitle\"><span class=\"kico\">▶</span>Jetzt Karte „Epilog: Gym am Abend“ aufziehen</div><div class=\"kwhen\">Genau mit dem Aufstoßen der Tür. Bis dahin bleibt die Karte vom Weg nach oben stehen.</div>"
 },
 {
 "tag": null,
 "kind": "vorlesen",
-"html": "<p>Das Eisenhain Gym ist voll. Die Händler vom Markt sind da, der Schmied, die alte Frau vom Brunnen und sogar der Mann mit der Taube. Die Taube auch. Sie wirkt beeindruckt.</p>\n<p><span class=\"var\">[Wenn Krümel mitgesungen hat:]</span> Hinter euch quillt die halbe Bar in die Halle, angeführt von Krümel, der immer noch dieselbe Strophe singt. Inzwischen singt ganz Pumpfurt mit.</p>\n<p><span class=\"var\">[Bei Ende C:]</span> Die Menschen stehen noch etwas wackelig auf den Beinen und reiben sich die Waden. Viele sitzen einfach auf dem Boden. Niemand rennt mehr.</p>\n<p>Bert stellt seine zwei Stapel ab und wischt sich über die Stirn. „War nur kurz“, sagt er. Er ist klatschnass.</p>\n<p><span class=\"var\">[Wenn die Halle befreit wurde:]</span> Die Trainierenden aus der Halle schieben den Karren bis vor die Racks. Der alte Veteran sagt zum letzten Mal an diesem Tag: „Pause.“ Diesmal setzen sich alle.</p>\n<p><span class=\"var\">[Wenn Rita umgedreht ist:]</span> Rita Reps steht etwas abseits, das Klemmbrett fest an die Brust gedrückt, als wüsste sie nicht, ob sie hier sein darf. Zange steht neben ihr und macht genau dasselbe.</p>\n<p>In der Mitte der Halle steht der Schrein des ewigen Pumps. Ohne seine Herzscheibe sieht die steinerne Vorrichtung seltsam leer aus, wie ein Gesicht ohne Lächeln. Die Kreidezeichen um ihn herum sind verblasst.</p>\n<p>Hilde tritt vor. Sie sieht die Herzscheibe an, dann euch.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Die Herzscheibe hebt man nicht allein. Hat man nie. Das war schon immer der Witz an der ganzen Sache. Nur hat es irgendwann keiner mehr erzählt.“</p>\n<p>Sie tritt zur Seite.</p>\n<p>„Alle zusammen. Auf drei.“</p>\n<p><span class=\"var\">[Wenn Karl das gute Ende erlebt hat:]</span> Hilde dreht sich zu Karl um. Er steht ganz hinten an der Wand, so weit weg wie möglich. „Du auch“, sagt sie. Karl zögert. Die ganze Halle wartet. Dann kommt er nach vorn und greift zu.</p>\n<p><span class=\"var\">[Wenn Karl das harte Ende erlebt hat:]</span> Karl sitzt auf einer Bank am Rand, die Hände im Schoß. Er sieht zu. Nur zu. Aber er sieht nicht weg.</p>"
+"html": "<p>Das Eisenhain Gym ist leer. Die letzte Abendsonne fällt in langen goldenen Streifen durch die Fenster. Staub tanzt in der Luft. Die Racks sind kahl, die Bänke verlassen. Eure Schritte hallen.</p>\n<p>In der Mitte der Halle steht der Schrein des ewigen Pumps. Ohne seine Herzscheibe sieht die steinerne Vorrichtung seltsam leer aus, wie ein Gesicht ohne Lächeln. Aus dem dunklen Schacht in ihrer Mitte steigt kalte Luft herauf.</p>\n<p>Ihr tragt die Herzscheibe bis an den Schrein und setzt sie am Rand ab. Hilde tritt neben euch.</p>"
+},
+{
+"tag": "WEG A: Pumpfurt wartet (gutes oder hartes Ende)",
+"kind": "vorlesen weg",
+"html": "<p>Draußen hört ihr Stimmen. Erst leise, dann immer mehr. Ganz Pumpfurt hat sich auf dem Marktplatz versammelt. Gesichter drücken sich an die Fensterscheiben, Kinder sitzen auf den Schultern ihrer Eltern, und in der offenen Tür drängeln sich der Bäcker, der Schmied und die alte Frau vom Brunnen. Der Mann mit der Taube hat die Taube hochgehoben, damit sie auch etwas sieht. Niemand traut sich herein. Alle warten.</p>\n<p>Hilde sieht die Herzscheibe an, dann euch.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Die Herzscheibe hebt man nicht allein. Hat man nie. Das war schon immer der Witz an der ganzen Sache. Nur hat es irgendwann keiner mehr erzählt.“</p>\n<p>Sie tritt zur Seite.</p>\n<p>„Alle zusammen. Auf drei.“</p>\n<p><span class=\"var\">[Wenn Karl das gute Ende erlebt hat:]</span> Hilde dreht sich zu Karl um. Er steht ganz hinten an der Tür, so weit weg wie möglich, und die Leute machen ihm Platz, ohne zu tuscheln. „Du auch“, sagt Hilde. Karl zögert. Dann kommt er nach vorn und greift zu.</p>\n<p><span class=\"var\">[Wenn Karl das harte Ende erlebt hat:]</span> Karl lehnt am Türrahmen, die Hände in den Taschen. Er sieht zu. Nur zu. Aber er sieht nicht weg.</p>"
 },
 {
 "tag": "MUSIK",
 "kind": "musik",
-"html": "<div class=\"mtrack\"><span class=\"mico\">♫</span>Last Goodbye</div><div class=\"mwhen\">Bei „Auf drei“, bevor gewürfelt wird.</div>"
+"html": "<div class=\"mtrack\"><span class=\"mico\">♫</span>Last Goodbye</div><div class=\"mwhen\">Weg A: bei „Auf drei“.</div>"
 },
 {
-"tag": "MECHANIK: Der letzte Lift",
+"tag": "MECHANIK: Der letzte Lift (Weg A)",
 "kind": "mechanik",
-"html": "<p>Alle Spielenden würfeln gleichzeitig einen W20. Es gibt kein Scheitern, die Würfe bestimmen nur, wie der Lift aussieht. Lies danach die passende Zeile vor.</p>\n<table><thead><tr><th>Ergebnis</th><th>Vorlesen</th></tr></thead><tbody><tr><td>Alle Würfe 10 oder mehr</td><td>„Die Scheibe gleitet in den Schrein, als wäre sie federleicht. Die ganze Stadt hält den Atem an und jubelt dann so laut, dass die Taube auffliegt.“</td></tr><tr><td>Gemischte Würfe</td><td>„Es wackelt. Jemand stöhnt, jemandem rutscht der Griff weg. Aber die anderen halten. Genau so soll es sein.“</td></tr><tr><td>Alle Würfe unter 10</td><td>„Die Scheibe kracht so laut in den Schrein, dass drei Fenster springen. Hilde nickt trotzdem zufrieden. ‚Unsauber. Aber ehrlich.‘“</td></tr></tbody></table>"
+"html": "<p>Alle würfeln gleichzeitig einen W20. Es gibt kein Scheitern, die Würfe bestimmen nur, wie der Lift aussieht.</p>\n<table><thead><tr><th>Ergebnis</th><th>Vorlesen</th></tr></thead><tbody><tr><td>Alle 10 oder mehr</td><td>„Die Scheibe gleitet in den Schrein, als wäre sie federleicht. Draußen jubelt ganz Pumpfurt so laut, dass die Fenster zittern.“</td></tr><tr><td>Gemischt</td><td>„Es wackelt. Jemand stöhnt, jemandem rutscht der Griff weg. Aber die anderen halten. Genau so soll es sein.“</td></tr><tr><td>Alle unter 10</td><td>„Die Scheibe kracht so laut in den Schrein, dass drei Fenster springen. Hilde nickt trotzdem zufrieden. ‚Unsauber. Aber ehrlich.‘“</td></tr></tbody></table>"
 },
 {
 "tag": "WERKZEUGKASTEN",
 "kind": "tool",
-"html": "<p>Reiter „Finale“: „Das Gym erstrahlt!“</p>"
+"html": "<p>Rechtsklick auf „S13_Herzscheibe_im_Schrein“ → „Zeigen“.</p>"
 },
 {
-"tag": "VORLESEN",
+"tag": "VORLESEN: Weg A, die Scheibe sitzt",
 "kind": "vorlesen",
-"html": "<p>Als die Herzscheibe in den Schrein sinkt, läuft ein goldenes Leuchten über den Stein. Es breitet sich über den Boden aus, an den Racks hinauf und an den Wänden entlang. Die vier Symbole aus der Rätselkammer erscheinen im Licht auf dem Schrein: eine Flamme, eine Hantel, ein Mond und ein Muskelarm.</p>\n<p>Diesmal leuchtet der Mond am hellsten.</p>\n<p>Die Racks füllen sich. Die Scheiben finden ihre Plätze, eine nach der anderen. Draußen auf dem Marktplatz sehen sich die Menschen an, blinzeln und lachen. Irgendwo fängt jemand an zu klatschen. Dann alle.</p>\n<p>Und im Eisenhain Gym wird zum ersten Mal an diesem Tag wieder Eisen bewegt.</p>"
+"html": "<p>Als die Herzscheibe in den Schrein sinkt, läuft ein goldenes Leuchten über den Stein. Ein heller Strahl schießt den Schacht hinunter in die Tiefe, und gleichzeitig breitet sich das Licht über den Boden aus, an den Racks hinauf und an den Wänden entlang. Die vier Symbole auf dem Schrein leuchten auf: Flamme, Hantel, Mond, Pflanze. Der Mond leuchtet am hellsten.</p>\n<p>In der Tür sagt der Bäcker leise: „Dürfen wir?“</p>"
 },
 {
-"tag": "VORLESEN: Hildes Scheiben",
-"kind": "vorlesen",
-"html": "<p>Nur ein Platz bleibt leer. Ganz oben im ältesten Rack, dort, wo Hildes alte Wettkampfscheiben hingen. Hilde sieht lange auf den leeren Haken.</p>\n<p>Dann tritt Pinky vor. Er hält etwas Kleines, Rosafarbenes in beiden Händen, als wäre es zerbrechlich. Eine winzige Kurzhantel. Ein Kilo. Vielleicht. Mit etwas gutem Willen. Auf dem Griff kann man noch ganz schwach die alte Goldschrift erkennen: H. Hantelherz.</p>\n<p>„Das ist die Allerschönste“, flüstert Pinky. „Die hab ich nicht poliert. Die war schon so.“</p>\n<p>Hilde nimmt die rosa Hantel. Sie dreht sie in der Hand. Dann hängt sie sie an den leeren Haken, ganz oben, wo jeder sie sehen kann.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Vierzig Jahre schweres Eisen. Und jetzt das.“</p>\n<p>Sie lacht. Zum ersten Mal an diesem Tag laut.</p>\n<p>„Passt.“</p>"
-},
-{
-"tag": "VORLESEN: Was aus Karl wird",
-"kind": "vorlesen",
-"html": "<p><span class=\"var\">[Gutes Ende:]</span> Karl wird Hildes Assistent. Er leitet ab jetzt jeden Sonntag den neuen Kurs des Gyms: „Ruhetag für Fortgeschrittene“. Am Anfang hält er es nur fünf Minuten auf der Matte aus. Am Ende des Sommers schläft er dabei ein. Das Gym feiert es wie einen Weltrekord.</p>\n<p><span class=\"var\">[Hartes Ende:]</span> Karl muss das Eisen zurückzahlen. Mit Arbeitsstunden. Jeden Abend räumt er alle Scheiben ordentlich weg. Hilde sitzt daneben und sagt nichts. Nach ein paar Wochen setzt er sich zum ersten Mal neben sie.</p>\n<p><span class=\"var\">[Bei Ende C zusätzlich:]</span> Ganz Pumpfurt hat eine Woche lang Muskelkater. Der Rat der Stadt erklärt ihn offiziell zum Feiertag.</p>\n<p><span class=\"var\">[Wenn Rita umgedreht ist:]</span> Rita Reps bleibt. Sie wird die erste Trainerin im Eisenhain Gym, die anderen beibringt, dass leichte Gewichte manchmal genau das Richtige sind. Mit Stoppuhr. Aber mit Pausen. Zange ist ihre Assistentin und trägt ein neues Klemmbrett aus echtem Holz.</p>\n<p><span class=\"var\">[Wenn Rita geflohen ist:]</span> Von Rita Reps fehlt jede Spur. Nur ihre Stoppuhr liegt eines Morgens vor der Tür des Gyms. Sie ist angehalten.</p>\n<p>Die übrigen rosa Kurzhanteln aus der Gießerei werden beim Stadtfest an die Kinder von Pumpfurt verteilt. Ab jetzt gibt es im Eisenhain Gym eine Kinderecke. Hilde behauptet, das sei schon immer ihr Plan gewesen.</p>"
+"tag": "WEG B: Pumpfurt rennt (Ende C)",
+"kind": "vorlesen weg",
+"html": "<p>Draußen ist es nicht still. Tapp. Tapp. Tapp. Durch die Fenster seht ihr sie: Ganz Pumpfurt rennt im Kreis um den Marktplatz. Der Bäcker. Die alte Frau vom Brunnen. Der Mann mit der Taube, die Taube auf der Schulter. Rote Augen, alle im selben Takt.</p>"
 },
 {
 "tag": "MUSIK",
 "kind": "musik",
-"html": "<div class=\"mtrack\"><span class=\"mico\">♫</span>Bring It In, Guys!</div><div class=\"mwhen\">Das Fest beginnt.</div>"
+"html": "<div class=\"mtrack\"><span class=\"mico\">■</span>Keine Musik</div><div class=\"mwhen\">Weg B: nur deine Stimme. Bei jedem „Rumms“ und „Dong“ schlägst du auf den Tisch.</div>"
+},
+{
+"tag": null,
+"kind": "vorlesen",
+"html": "<p>Und dann ändert sich die Richtung. Einer nach dem anderen schwenken die Läufer zur Tür des Gyms. Sie rennen direkt auf euch zu.</p>\n<p>Rumms.</p>\n<p>Der Erste prallt an der offenen Tür ab, als wäre dort eine Wand aus Glas. Er taumelt zurück, reiht sich wieder ein und rennt erneut an. Rumms. Dann der Nächste. Rumms. Rumms. Mit jedem Aufprall leuchtet der leere Schrein rot auf, und aus der Tiefe antwortet es.</p>\n<p>Dong.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Sie wollen zum Schrein. Der Takt zieht sie her. Wenn sie durchkommen, bevor die Scheibe drin ist, rennen sie nie wieder raus.“</p>\n<p>Ihr packt die Herzscheibe und hebt. Sie schwebt über der Vertiefung, und der Schrein leuchtet rot auf.</p>\n<p>Dong.</p>\n<p>Ein Stoß fährt durch eure Arme. Die Scheibe wird zurückgeschleudert, als wäre der Schrein ein Magnet, der falsch herum liegt. Ihr fangt sie gerade noch auf. An der Tür wird das Glas dünner. Eine Hand ist schon hindurch.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Er nimmt nichts an, was ruht, solange da draußen alle im Takt sind. Ihr müsst zwischen zwei Schlägen rein. Genau in die Stille.“</p>\n<p>Sie nimmt die Messingpfeife von ihrem Hals. Ihre Hände zittern.</p>\n<p>„Ich mache euch die Stille. Einmal. Dann habt ihr nur einen Atemzug.“</p>\n<p>Dong. Rumms. Dong. Rumms.</p>\n<p>Sie holt so tief Luft, wie es eine alte Frau nur kann, und bläst.</p>\n<p>Der Pfiff schneidet durch die Halle, durch die Fenster, über den ganzen Marktplatz. An der Tür bleiben die Läufer mitten im Sprung hängen. Der nächste Dong bleibt aus. Und mit einem hellen Knacken springt die Pfeife in Hildes Hand in zwei Teile.</p>\n<p>„Jetzt!“</p>\n<p><span class=\"var\">[Wenn Karl das gute Ende erlebt hat:]</span> Karl springt zur Tür, stellt sich direkt vor die erstarrten Läufer und ruft: „Stopp! Bleibt stehen. Ihr dürft.“ Der Bäcker in der ersten Reihe blinzelt. Seine Augen sind für einen Moment nicht mehr rot.</p>"
+},
+{
+"tag": "MECHANIK: Solange die Pfeife klingt (Weg B)",
+"kind": "mechanik",
+"html": "<p>Sobald du „Jetzt!“ gelesen hast, zählst du laut von 5 herunter. Bis du bei null bist, müssen alle Spielenden ihren W20 geworfen haben. Wer zu spät würfelt, zählt als „unter 10“. Wenn Karl „Stopp!“ gerufen hat, zählst du von 10 herunter.</p>\n<table><thead><tr><th>Ergebnis</th><th>Vorlesen</th></tr></thead><tbody><tr><td>Alle 10 oder mehr</td><td>„Ihr hebt, mitten in die Stille hinein. Die Scheibe sinkt in den Schrein, noch bevor der Pfiff verhallt ist. Das rote Leuchten wird golden. Nur ein feiner roter Riss bleibt im Stein zurück, dünn wie ein Haar.“</td></tr><tr><td>Gemischt</td><td>„Der Pfiff verklingt, und an der Tür zucken die ersten Hände. Ihr drückt mit letzter Kraft. Die Scheibe rutscht hinein, genau als der nächste Dong kommen will. Ein Riss fährt durch den Stein, und das Leuchten wird golden.“</td></tr><tr><td>Alle unter 10</td><td>„Der Pfiff ist verhallt. Dong. Die Glaswand an der Tür zerspringt, die ersten Läufer stolpern herein. Mit einem Schrei stemmt ihr die Scheibe in den Schrein. Der Stein knirscht, ein Riss fährt quer durch den ganzen Sockel. Dann sitzt sie. Das Leuchten wird golden, einen Schritt vor den ersten Füßen.“</td></tr></tbody></table>"
+},
+{
+"tag": "WERKZEUGKASTEN",
+"kind": "tool",
+"html": "<p>Rechtsklick auf „S13_Herzscheibe_im_Schrein_Riss“ → „Zeigen“.</p>"
+},
+{
+"tag": "MUSIK",
+"kind": "musik",
+"html": "<div class=\"mtrack\"><span class=\"mico\">♫</span>Last Goodbye</div><div class=\"mwhen\">Weg B: jetzt, wenn die Scheibe sitzt.</div>"
+},
+{
+"tag": "VORLESEN: Weg B, der Bann fällt",
+"kind": "vorlesen",
+"html": "<p>Ein goldener Strahl schießt den Schacht hinunter in die Tiefe. Die vier Symbole auf dem Schrein leuchten auf: Flamme, Hantel, Mond, Pflanze. Der Mond leuchtet am hellsten.</p>\n<p>An der Tür bleiben die Läufer stehen. Ihre Augen werden wieder braun, blau und grün. Der Bäcker sieht auf seine Füße, dann auf euch. Dann setzt er sich einfach auf die Türschwelle. Hinter ihm setzen sich alle anderen. Auf den Marktplatz, auf das Pflaster, aufeinander. Ganz Pumpfurt sitzt. Und atmet.</p>\n<p>Die alte Frau vom Brunnen sagt in die Stille: „Meine Waden.“</p>\n<p>Irgendjemand fängt an zu lachen. Dann alle.</p>"
+},
+{
+"tag": "TEIL 3: Hildes Scheiben (immer)",
+"kind": "vorlesen teil",
+"html": "<p>Nur ein Platz bleibt leer. Ganz oben im ältesten Rack, dort, wo Hildes alte Wettkampfscheiben hingen. Hilde sieht lange auf den leeren Haken.</p>\n<p>Dann schiebt sich Pinky durch die Menge in der Tür. Er hält etwas Kleines, Rosafarbenes in beiden Händen, als wäre es zerbrechlich. Eine winzige Kurzhantel. Ein Kilo. Vielleicht. Mit etwas gutem Willen. Auf dem Griff kann man noch ganz schwach die alte Goldschrift erkennen: H. Hantelherz.</p>\n<p>„Das ist die Allerschönste“, flüstert Pinky. „Die hab ich nicht poliert. Die war schon so.“</p>\n<p>Hilde nimmt die rosa Hantel. Sie dreht sie in der Hand. Dann hängt sie sie an den leeren Haken, ganz oben, wo jeder sie sehen kann.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Vierzig Jahre schweres Eisen. Und jetzt das.“</p>\n<p>Sie lacht. Zum ersten Mal an diesem Tag laut.</p>\n<p>„Passt.“</p>"
+},
+{
+"tag": "VORLESEN: Das Gym lebt",
+"kind": "vorlesen",
+"html": "<p><span class=\"var\">[Weg A:]</span> Hilde dreht sich zur Tür, in der ganz Pumpfurt steht und wartet. „Na los“, sagt sie. „Rein mit euch. Und hinterher wird aufgeräumt.“ Die Menge strömt herein. Noch am selben Abend klirrt es in der Halle. Es stöhnt. Irgendwo ruft jemand beleidigt: „Wer hat die Scheiben nicht weggeräumt?“</p>\n<p><span class=\"var\">[Weg B:]</span> Eine Woche lang bleibt das Eisenhain Gym geschlossen. Ganz Pumpfurt liegt mit Muskelkater im Bett, und der Rat der Stadt erklärt ihn offiziell zum Feiertag. Am achten Tag öffnet Hilde die Tür, und diesmal prallt niemand ab.</p>"
+},
+{
+"tag": "WERKZEUGKASTEN",
+"kind": "tool",
+"html": "<p>Reiter „Finale“: „Das Gym erstrahlt!“ Die volle Karte mit dem trainierenden Gym erscheint.</p>"
+},
+{
+"tag": "MUSIK",
+"kind": "musik",
+"html": "<div class=\"mtrack\"><span class=\"mico\">♫</span>Bring It In, Guys!</div><div class=\"mwhen\">Das Gym lebt wieder.</div>"
+},
+{
+"tag": null,
+"kind": "vorlesen",
+"html": "<p>Die Racks sind voll, an jeder Bank wird gedrückt, gezogen und gelacht. Der Schmied macht Kniebeugen, der Bäcker hängt an der Klimmzugstange, und in der neuen Kinderecke stemmen die Kleinsten von Pumpfurt rosa Kurzhanteln über ihre Köpfe. Der Schrein des ewigen Pumps leuchtet golden.</p>\n<p><span class=\"var\">[Weg B:]</span> Nur wer genau hinsieht, erkennt den feinen roten Riss im Stein.</p>\n<p>Im Eisenhain Gym wird wieder Eisen bewegt.</p>"
+},
+{
+"tag": "VORLESEN: Was aus Karl wird",
+"kind": "vorlesen",
+"html": "<p><span class=\"var\">[Gutes Ende:]</span> Karl wird Hildes Assistent. Er leitet ab jetzt jeden Sonntag den neuen Kurs des Gyms: „Ruhetag für Fortgeschrittene“. Am Anfang hält er es nur fünf Minuten auf der Matte aus. Am Ende des Sommers schläft er dabei ein. Das Gym feiert es wie einen Weltrekord.</p>\n<p><span class=\"var\">[Hartes Ende:]</span> Karl muss das Eisen zurückzahlen. Mit Arbeitsstunden. Jeden Abend räumt er alle Scheiben ordentlich weg. Hilde sitzt daneben und sagt nichts. Nach ein paar Wochen setzt er sich zum ersten Mal neben sie.</p>\n<p><span class=\"var\">[Wenn Rita umgedreht ist:]</span> Rita Reps bleibt. Sie wird die erste Trainerin im Eisenhain Gym, die anderen beibringt, dass leichte Gewichte manchmal genau das Richtige sind. Mit Stoppuhr. Aber mit Pausen. Zange ist ihre Assistentin und trägt ein neues Klemmbrett aus echtem Holz.</p>\n<p><span class=\"var\">[Wenn Rita geflohen ist:]</span> Von Rita Reps fehlt jede Spur. Nur ihre Stoppuhr liegt eines Morgens vor der Tür des Gyms. Sie ist angehalten.</p>\n<p>Die übrigen rosa Kurzhanteln aus der Gießerei werden an die Kinder von Pumpfurt verteilt. Ab jetzt gibt es im Eisenhain Gym eine Kinderecke. Hilde behauptet, das sei schon immer ihr Plan gewesen.</p>"
 },
 {
 "tag": "BELOHNUNGEN",
 "kind": "belohnungen",
-"html": "<p><span class=\"note\">(Zeig dazu die Mitgliedskarten und Hildes Pfeife auf dem Fernseher.)</span></p>\n<p>Hilde ruft euch nach vorn und drückt jedem von euch eine Karte in die Hand. Sie ist aus Eisen. Sie ist sehr schwer. Das ist Absicht. Ehrenmitglied auf Lebenszeit.</p>\n<p>Dann zieht sie ihre alte Messingpfeife aus der Tasche und legt sie in die Mitte.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Die hat mehr Streit beendet als jeder Bürgermeister. Passt gut auf sie auf.“</p>\n<table><thead><tr><th>•</th><th>Hildes Pfeife: Einmal pro Abenteuer stoppt sie jede Maschine, jeden Takt und jeden Streit für eine Runde.</th></tr></thead><tbody><tr><td>•</td><td>Jeder Held darf sich einen Gegenstand aus Teil 1 oder Teil 2 aussuchen und behalten.</td></tr></tbody></table>"
+"html": "<p><span class=\"note\">(Zeig dazu die Mitgliedskarten auf dem Fernseher. Hildes Pfeife zeigst du nur bei Weg A.)</span></p>\n<p>Hilde ruft euch nach vorn und drückt jedem von euch eine Karte in die Hand. Sie ist aus Eisen. Sie ist sehr schwer. Das ist Absicht. Ehrenmitglied auf Lebenszeit.</p>\n<p><span class=\"var\">[Weg A:]</span> Dann zieht sie ihre alte Messingpfeife aus der Tasche und legt sie in die Mitte. „Die hat mehr Streit beendet als jeder Bürgermeister. Passt gut auf sie auf.“</p>\n<p><span class=\"var\">[Weg B:]</span> Dann legt sie die zwei Hälften ihrer Pfeife in die Mitte. „Pfeifen tut sie nicht mehr. Aber sie erinnert euch daran, was es gekostet hat.“</p>\n<ul><li>Weg A, Hildes Pfeife: Einmal pro Abenteuer stoppt sie jede Maschine, jeden Takt und jeden Streit für eine Runde.</li><li>Weg B, Hildes zerbrochene Pfeife: Kein Effekt. Nur Erinnerung.</li><li>Jeder Held darf sich einen Gegenstand aus Teil 1 oder Teil 2 aussuchen und behalten.</li></ul>"
 },
 {
 "tag": "MUSIK",
@@ -572,7 +617,7 @@
 {
 "tag": "ABSCHLUSS: VORLESEN",
 "kind": "vorlesen",
-"html": "<p>Spät in der Nacht, als die letzten Lieder verklungen sind und die letzten Becher leer, steht ihr noch einmal in der großen Halle. Die Racks sind voll. Die Scheiben hängen ordentlich an ihren Plätzen. Ganz oben baumelt eine kleine rosa Hantel. Der Schrein des ewigen Pumps leuchtet ganz leise, wie ein Herz, das ruhig schlägt.</p>\n<p>Hilde sitzt auf ihrer Bank.</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Neben ihr sitzt Karl. Er hat die Augen geschlossen. Sie schweigen beide. Es ist eine gute Stille.</p>\n<p><span class=\"var\">[Wenn Karl nicht dabei ist:]</span> Neben ihr ist ein Platz frei. Sie lässt ihn frei. Es ist eine gute Stille, die auf jemanden wartet.</p>\n<p>Ihr geht zur Tür. Bevor ihr hinaustretet, hört ihr noch einmal ihre Stimme hinter euch.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Heute war Belastungstag. Morgen ist Ruhetag. Und übermorgen kommt ihr wieder. Ich meine das ernst.“</p>\n<p>Die Tür fällt hinter euch ins Schloss. Draußen liegt Pumpfurt ruhig unter den Sternen. Irgendwo streitet ein Mann mit einer Taube. Diesmal klingt es freundschaftlich.</p>\n<p>Das Eisenhain Gym ist wieder stark.</p>\n<p>Und ihr wart es auch.</p>\n<p>Ende.</p>"
+"html": "<p>Spät am Abend, als die letzten Gäste gegangen sind und die letzten Becher leer, steht ihr noch einmal in der großen Halle. Die Racks sind voll. Die Scheiben hängen ordentlich an ihren Plätzen. Ganz oben baumelt eine kleine rosa Hantel. Der Schrein des ewigen Pumps leuchtet ganz leise, wie ein Herz, das ruhig schlägt.</p>\n<p>Hilde sitzt auf ihrer Bank.</p>\n<p><span class=\"var\">[Wenn Karl dabei ist:]</span> Neben ihr sitzt Karl. Er hat die Augen geschlossen. Sie schweigen beide. Es ist eine gute Stille.</p>\n<p><span class=\"var\">[Wenn Karl nicht dabei ist:]</span> Neben ihr ist ein Platz frei. Sie lässt ihn frei. Es ist eine gute Stille, die auf jemanden wartet.</p>\n<p>Ihr geht zur Tür. Bevor ihr hinaustretet, hört ihr noch einmal ihre Stimme hinter euch.</p>\n<p><b>Hilde Hantelherz:</b></p>\n<p>„Heute war Belastungstag. Morgen ist Ruhetag. Und übermorgen kommt ihr wieder. Ich meine das ernst.“</p>\n<p>Die Tür fällt hinter euch ins Schloss. Draußen liegt Pumpfurt ruhig unter den Sternen. Irgendwo streitet ein Mann mit einer Taube. Diesmal klingt es freundschaftlich.</p>\n<p>Das Eisenhain Gym ist wieder stark.</p>\n<p>Und ihr wart es auch.</p>\n<p>Ende.</p>"
 }
 ]
 },
@@ -583,7 +628,7 @@
 {
 "tag": "SL",
 "kind": "sl",
-"html": "<p>Leg die Lieder in dieser Reihenfolge in eine Playlist und schalte „Song wiederholen“ ein. Dann läuft jedes Lied in Schleife, bis du auf „Weiter“ drückst. Im Skript steht jeder Track genau an der Stelle, an der du ihn startest.</p>\n<table><thead><tr><th>Nr.</th><th>Lied</th><th>Wann</th></tr></thead><tbody><tr><td>1</td><td>Once Upon a Time</td><td>Einstieg, Leise, solange du vorliest; Szene 13, Zum Abschluss</td></tr><tr><td>2</td><td>Another Medium</td><td>Szene 8, Sobald die Tür aufgeht</td></tr><tr><td>3</td><td>Hammer of Justice</td><td>Szene 8, Rita legt den Hebel um, das Band ruckt an</td></tr><tr><td>4</td><td>Quiet Water</td><td>Szene 8, Rita ist umgedreht; Szene 8, Der Hammer steht still (falls es nicht schon läuft)</td></tr><tr><td>5</td><td>Fallen Down</td><td>Szene 9, Leise, sobald jemand das Tagebuch liest</td></tr><tr><td>6</td><td>Waterfall</td><td>Szene 10, Ruhig</td></tr><tr><td>7</td><td>Run!</td><td>Szene 10, Sobald jemand an der Kante hängt; Szene 12, Nur bei Ende C</td></tr><tr><td>8</td><td>Bergentrückung</td><td>Szene 11, Sobald die Tür aufgeht</td></tr><tr><td>9</td><td>ASGORE</td><td>Szene 11, Mit dem ersten Dong</td></tr><tr><td>10</td><td>Your Best Nightmare</td><td>Szene 11, Ab Takt 2, wenn es knapp wird</td></tr><tr><td>11</td><td>SAVE the World</td><td>Szene 11, Sobald Karl zwei Herzpunkte hat</td></tr><tr><td>12</td><td>Hopes and Dreams</td><td>Szene 11, Takt 4: Hilde erscheint</td></tr><tr><td>13</td><td>His Theme</td><td>Szene 11, Erst Musik aus, ein paar Sekunden Stille, dann starten</td></tr><tr><td>14</td><td>Fallen Down (Reprise)</td><td>Szene 11, Hartes Ende</td></tr><tr><td>15</td><td>Burn in Despair!</td><td>Szene 11, Ende C</td></tr><tr><td>16</td><td>Reunited</td><td>Szene 12, Zum Aufbruch nach oben</td></tr><tr><td>17</td><td>Hotel</td><td>Szene 12, In der Bar</td></tr><tr><td>18</td><td>Long Elevator</td><td>Szene 12, Im Aufzug</td></tr><tr><td>19</td><td>Last Goodbye</td><td>Szene 13, Bei „Auf drei“, bevor gewürfelt wird</td></tr><tr><td>20</td><td>Bring It In, Guys!</td><td>Szene 13, Das Fest beginnt</td></tr></tbody></table>\n<p>Von „His Theme“, „Fallen Down (Reprise)“ und „Burn in Despair!“ spielst du nur das Ende, das ihr erreicht.</p>"
+"html": "<p>Leg die Lieder in dieser Reihenfolge in eine Playlist und schalte „Song wiederholen“ ein. Dann läuft jedes Lied in Schleife, bis du auf „Weiter“ drückst. Im Skript steht jeder Track genau an der Stelle, an der du ihn startest.</p>\n<table><thead><tr><th>Nr.</th><th>Lied</th><th>Wann</th></tr></thead><tbody><tr><td>1</td><td>Once Upon a Time</td><td>Einstieg, Leise, solange du vorliest; Szene 13, Zum Abschluss</td></tr><tr><td>2</td><td>Another Medium</td><td>Szene 8, Sobald die Tür aufgeht</td></tr><tr><td>3</td><td>Hammer of Justice</td><td>Szene 8, Rita legt den Hebel um, das Band ruckt an</td></tr><tr><td>4</td><td>Quiet Water</td><td>Szene 8, Rita ist umgedreht; Szene 8, Der Hammer steht still (falls es nicht schon läuft)</td></tr><tr><td>5</td><td>Fallen Down</td><td>Szene 9, Leise, sobald jemand das Tagebuch liest</td></tr><tr><td>6</td><td>Waterfall</td><td>Szene 10, Ruhig</td></tr><tr><td>7</td><td>Run!</td><td>Szene 10, Sobald jemand an der Kante hängt</td></tr><tr><td>8</td><td>Bergentrückung</td><td>Szene 11, Sobald die Tür aufgeht</td></tr><tr><td>9</td><td>ASGORE</td><td>Szene 11, Mit dem ersten Dong</td></tr><tr><td>10</td><td>Your Best Nightmare</td><td>Szene 11, Ab Takt 2, wenn es knapp wird</td></tr><tr><td>11</td><td>SAVE the World</td><td>Szene 11, Sobald Karl zwei Herzpunkte hat</td></tr><tr><td>12</td><td>Hopes and Dreams</td><td>Szene 11, Takt 4: Hilde erscheint</td></tr><tr><td>13</td><td>His Theme</td><td>Szene 11, Erst Musik aus, ein paar Sekunden Stille, dann starten</td></tr><tr><td>14</td><td>Fallen Down (Reprise)</td><td>Szene 11, Hartes Ende</td></tr><tr><td>15</td><td>Burn in Despair!</td><td>Szene 11, Ende C</td></tr><tr><td>16</td><td>Reunited</td><td>Szene 12, Zum Aufbruch nach oben</td></tr><tr><td>17</td><td>Hotel</td><td>Szene 12, In der Bar</td></tr><tr><td>18</td><td>Long Elevator</td><td>Szene 12, Im Aufzug</td></tr><tr><td>19</td><td>Last Goodbye</td><td>Szene 13, Weg A: bei „Auf drei“; Szene 13, Weg B: jetzt, wenn die Scheibe sitzt</td></tr><tr><td>20</td><td>Bring It In, Guys!</td><td>Szene 13, Das Gym lebt wieder</td></tr></tbody></table>\n<p>Von „His Theme“, „Fallen Down (Reprise)“ und „Burn in Despair!“ spielst du nur das Ende, das ihr erreicht.</p>"
 }
 ]
 }

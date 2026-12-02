@@ -1,7 +1,7 @@
 // Spielstand: Was die Helden bisher geschafft haben, und was daraus folgt.
-import OBR from "./vendor/obr-sdk.js?v=10";
-import { ID } from "./core.js?v=10";
-import { STACKS } from "./data.js?v=10";
+import OBR from "./vendor/obr-sdk.js?v=12";
+import { ID } from "./core.js?v=12";
+import { STACKS } from "./data.js?v=12";
 
 export const SPIEL_KEY = `${ID}/spielstand`;
 

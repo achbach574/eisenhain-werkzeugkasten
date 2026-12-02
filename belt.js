@@ -1,10 +1,10 @@
 // Fließband in Szene 8: Stapel wandern Richtung Presse und werden dort zerquetscht.
-import OBR from "./vendor/obr-sdk.js?v=10";
-import { ID } from "./core.js?v=10";
-import { BELT, STACKS, stackKeyOf } from "./data.js?v=10";
-import { findMap, applyTo } from "./layout.js?v=10";
-import { getSpiel, changeSpiel } from "./state.js?v=10";
-import { showOverlay } from "./show.js?v=10";
+import OBR from "./vendor/obr-sdk.js?v=12";
+import { ID } from "./core.js?v=12";
+import { BELT, STACKS, stackKeyOf } from "./data.js?v=12";
+import { findMap, applyTo } from "./layout.js?v=12";
+import { getSpiel, changeSpiel } from "./state.js?v=12";
+import { showOverlay } from "./show.js?v=12";
 
 export const BAND_KEY = `${ID}/band`;
 export const HAUFEN_KEY = `${ID}/haufen`;

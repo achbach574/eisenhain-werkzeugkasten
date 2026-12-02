@@ -1,6 +1,6 @@
 // Großanzeige auf dem Fernseher: Nachricht an alle, der Hintergrund öffnet das Overlay.
-import OBR from "./vendor/obr-sdk.js?v=10";
-import { ID } from "./core.js?v=10";
+import OBR from "./vendor/obr-sdk.js?v=12";
+import { ID } from "./core.js?v=12";
 
 export const OV_CH = `${ID}/overlay`;
 export const OV_MODAL = `${ID}/overlay-modal`;

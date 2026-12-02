@@ -1,8 +1,8 @@
 // Shake-Roulette: W6 entscheidet, welcher Shake aus Madame Makros Bar wirkt.
-import OBR, { buildLabel } from "./vendor/obr-sdk.js?v=10";
-import { ID } from "./core.js?v=10";
-import { SHAKES } from "./data.js?v=10";
-import { showOverlay } from "./show.js?v=10";
+import OBR, { buildLabel } from "./vendor/obr-sdk.js?v=12";
+import { ID } from "./core.js?v=12";
+import { SHAKES } from "./data.js?v=12";
+import { showOverlay } from "./show.js?v=12";
 
 export const SHAKE_KEY = `${ID}/shake`;
 export const SHAKE_VIS_KEY = `${ID}/shakeanzeige`;

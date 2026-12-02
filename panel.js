@@ -1,17 +1,17 @@
-import OBR from "./vendor/obr-sdk.js?v=10";
-import { WOUNDS_KEY, readState, stageFor, hearts, maxFor } from "./core.js?v=10";
-import { getSettings, setSettings, rerenderAll, healAll, escapeHtml } from "./actions.js?v=10";
-import { readScene, runCommands } from "./layout.js?v=10";
-import { getCountdown, placeCountdown, stepCountdown, removeCountdown, TAKT_EVENTS, HERZ_KEY, HERZ_MAX } from "./finale.js?v=10";
-import { ID } from "./core.js?v=10";
-import { STACKS } from "./data.js?v=10";
-import { getSpiel, changeSpiel, resetSpiel, countdownStart, folgen, applyTags, countSaved } from "./state.js?v=10";
-import { moveBelt, resetBelt, stopHammer } from "./belt.js?v=10";
-import { hideOverlay, showOverlay } from "./show.js?v=10";
-import { makeRoll, playRoll } from "./dice.js?v=10";
-import { playDong, playStamp, playGlory } from "./sound.js?v=10";
-import { prepareGym, revealGym } from "./epilog.js?v=10";
-import { drinkShake, nameOfToken } from "./shake.js?v=10";
+import OBR from "./vendor/obr-sdk.js?v=12";
+import { WOUNDS_KEY, readState, stageFor, hearts, maxFor } from "./core.js?v=12";
+import { getSettings, setSettings, rerenderAll, healAll, escapeHtml } from "./actions.js?v=12";
+import { readScene, runCommands } from "./layout.js?v=12";
+import { getCountdown, placeCountdown, stepCountdown, removeCountdown, TAKT_EVENTS, HERZ_KEY, HERZ_MAX } from "./finale.js?v=12";
+import { ID } from "./core.js?v=12";
+import { STACKS } from "./data.js?v=12";
+import { getSpiel, changeSpiel, resetSpiel, countdownStart, folgen, applyTags, countSaved } from "./state.js?v=12";
+import { moveBelt, resetBelt, stopHammer } from "./belt.js?v=12";
+import { hideOverlay, showOverlay } from "./show.js?v=12";
+import { makeRoll, playRoll } from "./dice.js?v=12";
+import { playDong, playStamp, playGlory } from "./sound.js?v=12";
+import { prepareGym, revealGym } from "./epilog.js?v=12";
+import { drinkShake, nameOfToken } from "./shake.js?v=12";
 
 const $ = (id) => document.getElementById(id);
 
@@ -250,7 +250,7 @@ OBR.onReady(() => { OBR.player.onChange(() => { if (!$("secD").hidden) renderWho
 const SZENE_KEY = `${ID}/szene`;
 let skript = null;
 async function loadSkript() {
-  if (!skript) skript = await (await fetch(new URL("assets/skript.json?v=10", location.href))).json();
+  if (!skript) skript = await (await fetch(new URL("assets/skript.json?v=12", location.href))).json();
   return skript;
 }
 async function renderSkript() {
@@ -289,3 +289,48 @@ OBR.onReady(() => { OBR.scene.onReadyChange(() => { if (!$("secK").hidden) rende
 // ---- Epilog ----
 $("gymPrep").addEventListener("click", safe(async () => { await prepareGym(); OBR.notification.show("Die volle Karte liegt unsichtbar bereit."); }));
 $("gymShow").addEventListener("click", safe(async () => { playGlory(); await revealGym(); }));
+
+// ---- Bilder sichern ----
+const LAYER_DE = { MAP: "Karte", CHARACTER: "Figur", MOUNT: "Reittier", PROP: "Gegenstand", NOTE: "Notiz", ATTACHMENT: "Anhang", PROP_ABOVE: "Gegenstand" };
+async function sceneImages() {
+  const items = await OBR.scene.items.getItems((i) => i.type === "IMAGE" && i.image && i.image.url);
+  const seen = new Map();
+  for (const i of items) if (!seen.has(i.image.url)) seen.set(i.image.url, i);
+  return [...seen.values()].sort((a, b) => (a.layer + a.name).localeCompare(b.layer + b.name));
+}
+const fileName = (i, mime) => {
+  const base = (i.name || "Bild").replace(/\[[^\]]*\]/g, "").replace(/[\\/:*?"<>|]+/g, "").trim().replace(/\s+/g, "_") || "Bild";
+  const ext = /png/.test(mime) ? "png" : /webp/.test(mime) ? "webp" : /gif/.test(mime) ? "gif" : /jpe?g/.test(mime) ? "jpg" : (i.image.mime || "image/png").split("/")[1] || "png";
+  return `${base}.${ext}`;
+};
+function showImgList(list, done = {}) {
+  $("imgOut").innerHTML = list.length
+    ? list.map((i) => `<div>${done[i.id] === true ? "✓" : done[i.id] === false ? "✗" : "•"} <a href="${escapeHtml(i.image.url)}" target="_blank" rel="noopener" style="color:var(--gold)">${escapeHtml(i.name || "Bild")}</a> <span class="muted">(${LAYER_DE[i.layer] || i.layer})</span></div>`).join("")
+      + `<div class="muted" style="margin-top:6px">Klick auf einen Namen öffnet das Bild in einem neuen Tab. Dort Rechtsklick → „Bild speichern unter“.</div>`
+    : "Keine Bilder in dieser Szene.";
+}
+$("imgList").addEventListener("click", async () => { try { showImgList(await sceneImages()); } catch (e) { $("imgOut").textContent = "Fehler: " + (e.message || e); } });
+$("imgAll").addEventListener("click", async () => {
+  try {
+    const list = await sceneImages();
+    const done = {};
+    showImgList(list, done);
+    for (const i of list) {
+      try {
+        const res = await fetch(i.image.url, { mode: "cors" });
+        if (!res.ok) throw new Error(res.status);
+        const blob = await res.blob();
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = fileName(i, blob.type);
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        done[i.id] = true;
+      } catch { done[i.id] = false; }
+      showImgList(list, done);
+      await new Promise((r) => setTimeout(r, 350));
+    }
+    const bad = Object.values(done).filter((v) => !v).length;
+    OBR.notification.show(bad ? `${list.length - bad} Bilder geladen, ${bad} nicht. Die mit ✗ über den Link öffnen und speichern.` : `${list.length} Bilder heruntergeladen.`);
+  } catch (e) { $("imgOut").textContent = "Fehler: " + (e.message || e); }
+});
