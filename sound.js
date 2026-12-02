@@ -1,5 +1,5 @@
 // Geräusche für den Fernseher, erzeugt im Browser (keine Audiodateien nötig).
-import { ac, clank } from "./dice.js?v=7";
+import { ac, clank } from "./dice.js?v=9";
 
 function noise(c, at, dur, gain, filterType, freq, q = 1) {
   const len = Math.floor(c.sampleRate * dur);

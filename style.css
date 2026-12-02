@@ -118,3 +118,16 @@ code { background: #120d0a; border: 1px solid var(--line); border-radius: 4px; p
 .skript table { border-collapse: collapse; width: 100%; font-size: .88em; }
 .skript td, .skript th { border: 1px solid var(--line); padding: 4px; vertical-align: top; text-align: left; }
 .skript h3 { font-size: 1em; color: var(--gold); }
+
+/* Skript: Musik genau an der Stelle, an der sie startet */
+.skript .blk.musik { background: #1d2333; border: 1px solid #3f5a8c; border-left: 5px solid #6f9cff; padding: 6px 10px; }
+.skript .blk.musik .mtrack { font-weight: 800; color: #cfe0ff; font-size: 1.02em; }
+.skript .blk.musik .mico { display: inline-block; width: 1.3em; color: #8fb3ff; }
+.skript .blk.musik .mwhen { color: #9fb0cf; font-size: .86em; margin-left: 1.3em; }
+.skript .blk.tool { background: #1c2a1d; border: 1px solid #3a6a3d; border-left: 5px solid #5fbf63; padding: 6px 10px; }
+.skript .blk.tool p { margin: 0; font-size: .9em; }
+.skript .blk.tool p::before { content: "⚙ "; color: #7fd383; }
+.skript .blk.cont { margin-top: -4px; }
+.skript .var { display: inline-block; font-family: "Segoe UI", system-ui, sans-serif; font-size: .78em; font-weight: 700; color: #ffd98a; background: #4a3516; border-radius: 6px; padding: 0 5px; margin-right: 3px; }
+.skript .note { color: var(--muted); font-style: italic; }
+.skript ul, .skript ol { margin: 0 0 7px; padding-left: 20px; }

@@ -1,12 +1,12 @@
-import OBR from "./vendor/obr-sdk.js?v=7";
-import { ID, WOUNDS_KEY } from "./core.js?v=7";
-import { healWound } from "./actions.js?v=7";
-import { changeHerz, HERZ_KEY, CD_KEY } from "./finale.js?v=7";
-import { OV_CH, OV_MODAL } from "./show.js?v=7";
-import { goblinFor, GOBLIN_KEY } from "./data.js?v=7";
-import { BAND_KEY, tagStacks, saveStacks, returnStacks } from "./belt.js?v=7";
-import { SPIEL_KEY, applyTags } from "./state.js?v=7";
-import { SHAKE_KEY, drinkShake, removeShake } from "./shake.js?v=7";
+import OBR from "./vendor/obr-sdk.js?v=9";
+import { ID, WOUNDS_KEY } from "./core.js?v=9";
+import { healWound } from "./actions.js?v=9";
+import { changeHerz, HERZ_KEY, CD_KEY } from "./finale.js?v=9";
+import { OV_CH, OV_MODAL } from "./show.js?v=9";
+import { goblinFor, GOBLIN_KEY } from "./data.js?v=9";
+import { BAND_KEY, tagStacks, saveStacks, returnStacks } from "./belt.js?v=9";
+import { SPIEL_KEY, applyTags } from "./state.js?v=9";
+import { SHAKE_KEY, drinkShake, removeShake } from "./shake.js?v=9";
 
 const here = (p) => new URL(p, window.location.href).href;
 const GM = (extra = []) => ({ roles: ["GM"], every: extra });

@@ -1,17 +1,17 @@
-import OBR from "./vendor/obr-sdk.js?v=7";
-import { WOUNDS_KEY, readState, stageFor, hearts, maxFor } from "./core.js?v=7";
-import { getSettings, setSettings, rerenderAll, healAll, escapeHtml } from "./actions.js?v=7";
-import { readScene, runCommands } from "./layout.js?v=7";
-import { getCountdown, placeCountdown, stepCountdown, removeCountdown, TAKT_EVENTS, HERZ_KEY, HERZ_MAX } from "./finale.js?v=7";
-import { ID } from "./core.js?v=7";
-import { STACKS } from "./data.js?v=7";
-import { getSpiel, changeSpiel, resetSpiel, countdownStart, folgen, applyTags, countSaved } from "./state.js?v=7";
-import { moveBelt, resetBelt, stopHammer } from "./belt.js?v=7";
-import { hideOverlay, showOverlay } from "./show.js?v=7";
-import { makeRoll, playRoll } from "./dice.js?v=7";
-import { playDong, playStamp, playGlory } from "./sound.js?v=7";
-import { prepareGym, revealGym } from "./epilog.js?v=7";
-import { drinkShake, nameOfToken } from "./shake.js?v=7";
+import OBR from "./vendor/obr-sdk.js?v=9";
+import { WOUNDS_KEY, readState, stageFor, hearts, maxFor } from "./core.js?v=9";
+import { getSettings, setSettings, rerenderAll, healAll, escapeHtml } from "./actions.js?v=9";
+import { readScene, runCommands } from "./layout.js?v=9";
+import { getCountdown, placeCountdown, stepCountdown, removeCountdown, TAKT_EVENTS, HERZ_KEY, HERZ_MAX } from "./finale.js?v=9";
+import { ID } from "./core.js?v=9";
+import { STACKS } from "./data.js?v=9";
+import { getSpiel, changeSpiel, resetSpiel, countdownStart, folgen, applyTags, countSaved } from "./state.js?v=9";
+import { moveBelt, resetBelt, stopHammer } from "./belt.js?v=9";
+import { hideOverlay, showOverlay } from "./show.js?v=9";
+import { makeRoll, playRoll } from "./dice.js?v=9";
+import { playDong, playStamp, playGlory } from "./sound.js?v=9";
+import { prepareGym, revealGym } from "./epilog.js?v=9";
+import { drinkShake, nameOfToken } from "./shake.js?v=9";
 
 const $ = (id) => document.getElementById(id);
 
@@ -250,7 +250,7 @@ OBR.onReady(() => { OBR.player.onChange(() => { if (!$("secD").hidden) renderWho
 const SZENE_KEY = `${ID}/szene`;
 let skript = null;
 async function loadSkript() {
-  if (!skript) skript = await (await fetch(new URL("assets/skript.json?v=7", location.href))).json();
+  if (!skript) skript = await (await fetch(new URL("assets/skript.json?v=9", location.href))).json();
   return skript;
 }
 async function renderSkript() {
@@ -258,7 +258,7 @@ async function renderSkript() {
   if (!$("kScene").options.length) {
     $("kScene").innerHTML = sk.map((s) => `<option value="${s.id}">${escapeHtml(s.title.replace(/^Szene (\d+): /, "$1 · "))}</option>`).join("");
   }
-  let id = sk[1] ? sk[1].id : sk[0].id;
+  let id = sk[0].id;
   if (await OBR.scene.isReady()) {
     const m = await OBR.scene.getMetadata();
     if (m[SZENE_KEY] && sk.some((s) => s.id === m[SZENE_KEY])) id = m[SZENE_KEY];
@@ -266,8 +266,13 @@ async function renderSkript() {
   $("kScene").value = id;
   const sc = sk.find((s) => s.id === id);
   const cls = (t) => (t || "").toLowerCase().split(/[: ]/)[0].replace(/[^a-zäöü]/g, "");
-  $("kChips").innerHTML = sc.blocks.map((b, k) => b.tag ? `<button data-k="${k}">${escapeHtml(b.tag.split(":")[0])}</button>` : "").join("");
-  $("kBody").innerHTML = sc.blocks.map((b, k) => `<div class="blk ${cls(b.tag)}" id="blk${k}">${b.tag ? `<div class="tag">${escapeHtml(b.tag)}</div>` : ""}${b.html}</div>`).join("");
+  const chip = (b) => b.tag && b.kind !== "musik" && b.kind !== "tool";
+  $("kChips").innerHTML = sc.blocks.map((b, k) => chip(b) ? `<button data-k="${k}">${escapeHtml(b.tag.split(":")[0])}</button>` : "").join("");
+  $("kBody").innerHTML = sc.blocks.map((b, k) => {
+    const c = b.kind || cls(b.tag);
+    const head = b.tag && c !== "musik" && c !== "tool" ? `<div class="tag">${escapeHtml(b.tag)}</div>` : "";
+    return `<div class="blk ${c}${b.tag ? "" : " cont"}" id="blk${k}">${head}${b.html}</div>`;
+  }).join("");
 }
 $("kScene").addEventListener("change", async () => {
   if (await OBR.scene.isReady()) await OBR.scene.setMetadata({ [SZENE_KEY]: $("kScene").value });
